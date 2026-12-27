@@ -5,7 +5,7 @@ The *gr-gsm* project is based on the *gsm-receiver* written by Piotr Krysik (als
 The aim is to provide set of tools for receiving information transmitted by GSM equipment/devices.
 
 Installation and usage
-======================
+====================== 
 Please see project's [wiki](https://osmocom.org/projects/gr-gsm/wiki/index) for information on [installation](https://osmocom.org/projects/gr-gsm/wiki/Installation) and [usage](https://github.com/ptrkrysik/gr-gsm/wiki/Usage) of gr-gsm.
 
 Mailing list
